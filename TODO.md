@@ -71,6 +71,7 @@ real hub.
   sleeps is simulated by the hub (PDF), so the read back is the hub's view.
 - **No `keywords`** in the manifest; `countries: ["GB"]` with
   `gladys_version >= 5.3.0` (decision of 2026-11-12).
+- 2026-12-08 — Logo: permitted; https://www.heatmiser.com/ header logo ('IMI Heatmiser', wp-content/uploads/2025/06/IMI-Heatmiser-Logo-2-1.png, copied as is to assets/logo.png); no terms/brand page with a logo clause found (https://www.heatmiser.com/heatmiser-policies/ read: privacy notices only); holder read there: Heatmiser UK Limited, a subsidiary of IMI plc.
 
 ## Next
 

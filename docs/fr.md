@@ -140,3 +140,5 @@ configuration après avoir vérifié qu'il s'agit bien de votre hub.
 `/data/heatmiser-neohub-state.json` garde l'heure de la dernière lecture, la
 pause, les empreintes de certificat apprises, les commandes d'arrêt encore à
 envoyer et, pour un jeton refusé, une étiquette de 8 bits (jamais le jeton).
+
+Heatmiser et son logo sont des marques de Heatmiser UK Limited. Cette intégration est non officielle, sans lien avec Heatmiser UK Limited ni approuvée par Heatmiser UK Limited.

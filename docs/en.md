@@ -133,3 +133,5 @@ have checked it is your hub.
 `/data/heatmiser-neohub-state.json` keeps the time of the last read, the pause,
 the learnt certificate fingerprints, the stop commands still to send, and,
 for a refused token, an 8-bit tag (never the token).
+
+Heatmiser and its logo are trademarks of Heatmiser UK Limited. This integration is unofficial and is not affiliated with, endorsed or sponsored by Heatmiser UK Limited.

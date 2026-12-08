@@ -47,3 +47,5 @@ SOFTWARE.
   Einar Otto Stangvik, (c) 2013 Arnout Kazemier and contributors, (c) 2016
   Luigi Pinca and contributors. Its license file ships in the image with the
   package (`node_modules/ws/LICENSE`).
+
+Heatmiser and its logo are trademarks of Heatmiser UK Limited. This integration is unofficial and is not affiliated with, endorsed or sponsored by Heatmiser UK Limited.
